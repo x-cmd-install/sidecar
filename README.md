@@ -37,7 +37,7 @@ Total: **674,199** lines of code across **2808** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,098 · **Forks**: 81 · **Open issues**: 91 · **Contributors**: 23
+- **Stars**: 1,097 · **Forks**: 80 · **Open issues**: 91 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **674,199** lines of code across **2808** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 1 | 0 | 2 | 0 |
-| last60d | 2026-10-01 | 4 | 0 | 2 | 0 | 3 | 0 |
-| 90d | 2026-09-01 | 7 | 6 | 2 | 0 | 3 | 0 |
-| last180d | 2026-06-03 | 47 | 59 | 2 | 3 | 4 | 0 |
-| 360d | 2025-12-05 | 100 | 195 | 2 | 61 | 30 | 0 |
-| last720d | 2024-12-10 | 100 | 195 | 2 | 61 | 30 | 3569 |
+| 30d | 2026-11-01 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last60d | 2026-10-02 | 3 | 0 | 2 | 0 | 3 | 50 |
+| 90d | 2026-09-02 | 7 | 1 | 2 | 0 | 3 | 401 |
+| last180d | 2026-06-04 | 47 | 59 | 2 | 3 | 4 | 2033 |
+| 360d | 2025-12-06 | 100 | 195 | 2 | 61 | 30 | 3130 |
+| last720d | 2024-12-11 | 100 | 195 | 2 | 61 | 30 | 3569 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for sidecar lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:23:04Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:09:43Z._
