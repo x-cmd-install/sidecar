@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 20047554,
       "digest": "sha256:d8de674a64811fbadd4ef77523e036297ad326b83c42a1ed3a2d3d795de5c7bc",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-12-10T01:53:07Z",
       "updated_at": "2026-12-10T01:53:08Z",
       "browser_download_url": "https://github.com/marcus/sidecar/releases/download/v1.18.0/sidecar_1.18.0_linux_amd64.tar.gz"
