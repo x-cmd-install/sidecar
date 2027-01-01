@@ -37,22 +37,22 @@ Total: **674,248** lines of code across **2808** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,116 · **Forks**: 80 · **Open issues**: 91 · **Contributors**: 23
+- **Stars**: 1,117 · **Forks**: 81 · **Open issues**: 91 · **Contributors**: 23
 
 ## Totals (cumulative)
 
-- **Releases**: 158 · **Merged PRs**: 195 · **Open PRs**: 2 · **Closed issues**: 61 · **Open issues**: 30 · **Commits**: 3575
+- **Releases**: 158 · **Merged PRs**: 195 · **Open PRs**: 3 · **Closed issues**: 61 · **Open issues**: 30 · **Commits**: 3575
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 0 | 0 | 0 | 0 | 5 |
-| last60d | 2026-11-01 | 1 | 0 | 1 | 0 | 2 | 6 |
-| 90d | 2026-10-02 | 4 | 0 | 2 | 0 | 3 | 72 |
-| last180d | 2026-07-04 | 45 | 57 | 2 | 2 | 4 | 2031 |
-| 360d | 2026-01-05 | 100 | 195 | 2 | 61 | 30 | 2916 |
-| last720d | 2025-01-10 | 100 | 195 | 2 | 61 | 30 | 3575 |
+| 30d | 2026-12-02 | 1 | 0 | 1 | 0 | 0 | 5 |
+| last60d | 2026-11-02 | 1 | 0 | 2 | 0 | 2 | 6 |
+| 90d | 2026-10-03 | 4 | 0 | 3 | 0 | 3 | 72 |
+| last180d | 2026-07-05 | 45 | 57 | 3 | 2 | 4 | 2031 |
+| 360d | 2026-01-06 | 100 | 195 | 3 | 61 | 30 | 2916 |
+| last720d | 2025-01-11 | 100 | 195 | 3 | 61 | 30 | 3575 |
 
 ## Release assets
 
@@ -73,4 +73,4 @@ Install metadata for sidecar lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:07:33Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:36:51Z._
