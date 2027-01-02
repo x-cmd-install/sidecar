@@ -2,28 +2,28 @@ about:
   description: "Use sidecar next to CLI agents for diffs, file trees, conversation history, and task management with td"
   license: MIT
   homepage: 
-  head: 8d4a464
+  head: 53c5ca7
   archived: false
-  latestVersion: "v1.18.0"
-  latestRelease: "v1.18.0"
+  latestVersion: "v1.19.0"
+  latestRelease: "v1.19.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:36:39Z
+  collectedAt: 2027-01-02T05:54:18Z
 timeline:
   created: 2025-12-26
-  lastCommit: 2026-12-10
-  lastVersion: 2026-12-10
-  lastRelease: 2026-12-10
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-02
+  lastRelease: 2027-01-02
   lastPrerelease: 
 popularity:
-  star: 1117
+  star: 1118
   watcher: 6
-  fork: 81
-  release: 158
+  fork: 82
+  release: 159
   contributor: 23
-  pullRequest: 242
+  pullRequest: 243
   issue: 91
 language:
-  Go: 26099743
+  Go: 26100363
   Shell: 486268
   JavaScript: 289051
   HTML: 142261
@@ -33,70 +33,70 @@ language:
   PowerShell: 21509
   Makefile: 8298
   Go Template: 1220
-totalBytes: 27269148
+totalBytes: 27269768
 recent:
   last30d:
-    since: 2026-12-02
-    release: 1
-    mergedPR: 0
-    openPR: 1
-    closedIssue: 0
-    openIssue: 0
-    commit: 5
-  last60d:
-    since: 2026-11-02
-    release: 1
+    since: 2026-12-03
+    release: 2
     mergedPR: 0
     openPR: 2
     closedIssue: 0
-    openIssue: 2
-    commit: 6
-  last90d:
-    since: 2026-10-03
-    release: 4
+    openIssue: 0
+    commit: 7
+  last60d:
+    since: 2026-11-03
+    release: 2
     mergedPR: 0
     openPR: 3
     closedIssue: 0
+    openIssue: 2
+    commit: 8
+  last90d:
+    since: 2026-10-04
+    release: 5
+    mergedPR: 0
+    openPR: 4
+    closedIssue: 0
     openIssue: 3
-    commit: 72
+    commit: 74
   last180d:
-    since: 2026-07-05
-    release: 45
+    since: 2026-07-06
+    release: 46
     mergedPR: 57
-    openPR: 3
+    openPR: 4
     closedIssue: 2
     openIssue: 4
-    commit: 2031
+    commit: 2033
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 100
     mergedPR: 195
-    openPR: 3
+    openPR: 4
     closedIssue: 61
     openIssue: 30
-    commit: 2916
+    commit: 2918
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
     mergedPR: 195
-    openPR: 3
+    openPR: 4
     closedIssue: 61
     openIssue: 30
-    commit: 3575
+    commit: 3577
 total:
-  release: 158
+  release: 159
   mergedPR: 195
-  openPR: 3
+  openPR: 4
   closedIssue: 61
   openIssue: 30
-  commit: 3575
+  commit: 3577
 ---
 path: /home/runner/.x-repo/github.com/marcus/sidecar
-collectedAt: 2027-01-01T06:36:44Z
+collectedAt: 2027-01-02T05:54:24Z
 loc:
   Go:
-    code: 606064
-    comments: 93024
+    code: 606085
+    comments: 93026
     blanks: 62521
     files: 2536
   Json:
@@ -166,20 +166,20 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 44124
-    blanks: 19567
-    files: 293
+    comments: 44157
+    blanks: 19582
+    files: 294
   Text:
     code: 0
     comments: 5296
     blanks: 313
     files: 174
 total:
-  code: 685186
-  comments: 148735
-  blanks: 86631
-  files: 3378
+  code: 685207
+  comments: 148770
+  blanks: 86646
+  files: 3379
 ---
 
 ---
-{"id":476063635,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQvSvYM4cYCeT","tag_name":"v1.18.0","target_commitish":"main","name":"v1.18.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-10T01:34:26Z","updated_at":"2026-12-10T01:53:10Z","published_at":"2026-12-10T01:53:10Z","assets":[{"id":858188700,"node_id":"RA_kwDOQvSvYM4zJuuc","name":"checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":402,"digest":"sha256:5f9effa8e7eb3c15a63ac1550f1d81caf945d3b1f213c5e9d123f5680d6b8913","download_count":22,"created_at":"2026-12-10T01:53:09Z","updated_at":"2026-12-10T01:53:09Z"},{"id":858188587,"node_id":"RA_kwDOQvSvYM4zJusr","name":"sidecar_1.18.0_darwin_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":20391188,"digest":"sha256:5f44adefc533adde00c814361e5b6b240d7a50c7f1c2f7dfb8952a90a7b1c726","download_count":7,"created_at":"2026-12-10T01:53:07Z","updated_at":"2026-12-10T01:53:08Z"},{"id":858188588,"node_id":"RA_kwDOQvSvYM4zJuss","name":"sidecar_1.18.0_darwin_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":19171870,"digest":"sha256:52676a744f87a11f98c455c7af4efe5fc42f37e3b6306f4932ad47712ade5333","download_count":10,"created_at":"2026-12-10T01:53:07Z","updated_at":"2026-12-10T01:53:08Z"},{"id":858188584,"node_id":"RA_kwDOQvSvYM4zJuso","name":"sidecar_1.18.0_linux_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":20047554,"digest":"sha256:d8de674a64811fbadd4ef77523e036297ad326b83c42a1ed3a2d3d795de5c7bc","download_count":79,"created_at":"2026-12-10T01:53:07Z","updated_at":"2026-12-10T01:53:08Z"},{"id":858188582,"node_id":"RA_kwDOQvSvYM4zJusm","name":"sidecar_1.18.0_linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":18368795,"digest":"sha256:6174a3d6ee87c01a598c9195954775a06301226ea9117c92abfe2ba33873a991","download_count":9,"created_at":"2026-12-10T01:53:07Z","updated_at":"2026-12-10T01:53:09Z"}],"body":"## Changelog\n* 7a7cb3fe13bd82089fdef9df17943f45335184de AGENTS.md: add test isolation, td pin and live UI deploy rules\n* e9b73043fc8be88ea6abb4984b3738c2e8e21cc8 chore(deps): bump github.com/marcus/td from v0.66.0 to v0.71.1 and pin test TLS clock\n* 1c977c366436e61978e47268da7e8b4aa7e2b437 release: prepare v1.18.0\n* 8d4a46453ee7643a6a598aab3e256b4157983a40 test(cli): use list-panes in waitTmuxPanesCWD and wait after split-window\n* 5830b70f417fdb056ddb3f5afa2a3c03188fd7a6 test(cli): wait for tmux pane chdir after new-session -d in Linux CI\n* 6b100c31b063f10cb0f58c1a922fa357cc567918 test(workspaceops): wait for tmux pane chdir in live orphan cwd test\n\n"}
+{"id":507250279,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOQvSvYM4ePAZn","tag_name":"v1.19.0","target_commitish":"main","name":"v1.19.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2027-01-02T04:38:53Z","updated_at":"2027-01-02T04:50:39Z","published_at":"2027-01-02T04:49:55Z","assets":[{"id":987695380,"node_id":"RA_kwDOQvSvYM463wkU","name":"checksums.txt","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":402,"digest":"sha256:79b42910f508c9876f6092a17a302a4c558d618f34e4d79df3184fcc9edbf6f1","download_count":3,"created_at":"2027-01-02T04:49:51Z","updated_at":"2027-01-02T04:49:51Z"},{"id":987694726,"node_id":"RA_kwDOQvSvYM463waG","name":"sidecar_1.19.0_darwin_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":20960629,"digest":"sha256:2f434b070e25b273713161b2cfc997ddf1daa7019dff4f170d8c696f17349cc9","download_count":3,"created_at":"2027-01-02T04:49:39Z","updated_at":"2027-01-02T04:49:52Z"},{"id":987694729,"node_id":"RA_kwDOQvSvYM463waJ","name":"sidecar_1.19.0_darwin_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":19694912,"digest":"sha256:36bc530d2ef3955a3b7266e88a2369e011592e351750f5263640754b02200e34","download_count":3,"created_at":"2027-01-02T04:49:39Z","updated_at":"2027-01-02T04:49:55Z"},{"id":987694728,"node_id":"RA_kwDOQvSvYM463waI","name":"sidecar_1.19.0_linux_amd64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":20610697,"digest":"sha256:02af6d256e16e3919d9d21d199f759c1ee45a4006224aa2276a416bbbc3e15d5","download_count":3,"created_at":"2027-01-02T04:49:39Z","updated_at":"2027-01-02T04:49:50Z"},{"id":987694724,"node_id":"RA_kwDOQvSvYM463waE","name":"sidecar_1.19.0_linux_arm64.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":18878124,"digest":"sha256:c40e2eb7dded6932379d709fc7fa8b814df8345bcfcccd1409dc43470d6b80e0","download_count":3,"created_at":"2027-01-02T04:49:39Z","updated_at":"2027-01-02T04:49:50Z"}],"body":"### td\n\n- **Review or close one issue at a time.** The td tab now acts on the selected issue only. To submit an epic and its open or in-progress descendants together, run `td review <epic> --cascade` with td v0.72.0.\n- **Switching projects now switches td sessions too.** When you start an issue from a linked worktree, td records the branch and checkout you selected in Sidecar.\n- In small terminals, dialogs scroll to the focused field and clicks follow wrapped rows. The board editor keeps your draft if a query preview fails.\n- New projects get the same optional agent instructions as `td init`, including how to start a session and record a review.\n\n### Tasks\n\n- The Projects view keeps an area visible even when all its open tasks belong to projects inside it. Each task appears once, under its project.\n- The agenda, task details and time picker follow your Tasks `time_format` setting.\n\n### Dependencies\n\n- Sidecar now embeds [td v0.72.0](https://github.com/marcus/td/releases/tag/v0.72.0) and [Tasks v1.29.0](https://github.com/marcus/tasks/releases/tag/v1.29.0), up from v0.71.1 and v1.19.0 respectively. Update the standalone `td` command separately for the new CLI features.\n\n[Full diff from v1.18.0](https://github.com/marcus/sidecar/compare/v1.18.0...v1.19.0)\n"}
