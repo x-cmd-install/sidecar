@@ -14,11 +14,11 @@ x install sidecar
 
 ## Code insight
 
-Total: **674,248** lines of code across **2808** files in the top 5 languages.
+Total: **674,269** lines of code across **2808** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 606,064 | 93,024 | 62,521 | 2536 |
+| Go | 606,085 | 93,026 | 62,521 | 2536 |
 | Json | 40,609 | 0 | 0 | 126 |
 | Sh | 10,235 | 1,678 | 1,286 | 89 |
 | JavaScript | 5,597 | 1,518 | 454 | 33 |
@@ -31,38 +31,38 @@ Total: **674,248** lines of code across **2808** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.18.0` (2026-12-10)
-- **Last commit**: 2026-12-10
+- **Latest**: `v1.19.0` (2027-01-02)
+- **Last commit**: 2027-01-02
 - **Assets in release**: 5
 
 ## Popularity
 
-- **Stars**: 1,117 · **Forks**: 81 · **Open issues**: 91 · **Contributors**: 23
+- **Stars**: 1,118 · **Forks**: 82 · **Open issues**: 91 · **Contributors**: 23
 
 ## Totals (cumulative)
 
-- **Releases**: 158 · **Merged PRs**: 195 · **Open PRs**: 3 · **Closed issues**: 61 · **Open issues**: 30 · **Commits**: 3575
+- **Releases**: 159 · **Merged PRs**: 195 · **Open PRs**: 4 · **Closed issues**: 61 · **Open issues**: 30 · **Commits**: 3577
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 0 | 1 | 0 | 0 | 5 |
-| last60d | 2026-11-02 | 1 | 0 | 2 | 0 | 2 | 6 |
-| 90d | 2026-10-03 | 4 | 0 | 3 | 0 | 3 | 72 |
-| last180d | 2026-07-05 | 45 | 57 | 3 | 2 | 4 | 2031 |
-| 360d | 2026-01-06 | 100 | 195 | 3 | 61 | 30 | 2916 |
-| last720d | 2025-01-11 | 100 | 195 | 3 | 61 | 30 | 3575 |
+| 30d | 2026-12-03 | 2 | 0 | 2 | 0 | 0 | 7 |
+| last60d | 2026-11-03 | 2 | 0 | 3 | 0 | 2 | 8 |
+| 90d | 2026-10-04 | 5 | 0 | 4 | 0 | 3 | 74 |
+| last180d | 2026-07-06 | 46 | 57 | 4 | 2 | 4 | 2033 |
+| 360d | 2026-01-07 | 100 | 195 | 4 | 61 | 30 | 2918 |
+| last720d | 2025-01-12 | 100 | 195 | 4 | 61 | 30 | 3577 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/marcus/sidecar/releases/download/v1.18.0/checksums.txt) | 402 B | `other` |
-| [sidecar_1.18.0_darwin_amd64.tar.gz](https://github.com/marcus/sidecar/releases/download/v1.18.0/sidecar_1.18.0_darwin_amd64.tar.gz) | 19.4 MiB | `native/darwin/x64` |
-| [sidecar_1.18.0_darwin_arm64.tar.gz](https://github.com/marcus/sidecar/releases/download/v1.18.0/sidecar_1.18.0_darwin_arm64.tar.gz) | 18.3 MiB | `native/darwin/arm64` |
-| [sidecar_1.18.0_linux_amd64.tar.gz](https://github.com/marcus/sidecar/releases/download/v1.18.0/sidecar_1.18.0_linux_amd64.tar.gz) | 19.1 MiB | `native/linux/x64` |
-| [sidecar_1.18.0_linux_arm64.tar.gz](https://github.com/marcus/sidecar/releases/download/v1.18.0/sidecar_1.18.0_linux_arm64.tar.gz) | 17.5 MiB | `native/linux/arm64` |
+| [checksums.txt](https://github.com/marcus/sidecar/releases/download/v1.19.0/checksums.txt) | 402 B | `other` |
+| [sidecar_1.19.0_darwin_amd64.tar.gz](https://github.com/marcus/sidecar/releases/download/v1.19.0/sidecar_1.19.0_darwin_amd64.tar.gz) | 20.0 MiB | `native/darwin/x64` |
+| [sidecar_1.19.0_darwin_arm64.tar.gz](https://github.com/marcus/sidecar/releases/download/v1.19.0/sidecar_1.19.0_darwin_arm64.tar.gz) | 18.8 MiB | `native/darwin/arm64` |
+| [sidecar_1.19.0_linux_amd64.tar.gz](https://github.com/marcus/sidecar/releases/download/v1.19.0/sidecar_1.19.0_linux_amd64.tar.gz) | 19.7 MiB | `native/linux/x64` |
+| [sidecar_1.19.0_linux_arm64.tar.gz](https://github.com/marcus/sidecar/releases/download/v1.19.0/sidecar_1.19.0_linux_arm64.tar.gz) | 18.0 MiB | `native/linux/arm64` |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for sidecar lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:36:51Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:54:30Z._
